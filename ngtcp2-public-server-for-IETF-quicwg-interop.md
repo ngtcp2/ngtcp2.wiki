@@ -24,4 +24,5 @@
 
 # Downloading qlog
 
-Server side qlog can be downloaded via `https://nghttp2.org/qlog/<SERVER SCID>.qlog`.
+Server side qlog is available at `https://nghttp2.org/qlog/<SERVER SCID>.qlog`.
+Please note that they may be deleted at any time without any notice.
