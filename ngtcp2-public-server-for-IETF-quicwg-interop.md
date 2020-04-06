@@ -7,6 +7,7 @@
 
 - `/<N>`: Returns `<N>` bytes of NUL.
 - `/<PATH>?push=/<PATH_1>&push=<PATH_2>&...&push=<PATH_N>`: Push resources specified by `/<PATH_1>`, `/<PATH_2>`, ... and `/<PATH_N>`.
+- `/<PATH?u=<URGENCY>&i=<INCREMENTAL>`: Specify HTTP priority urgency and incremental for server to override priority requested in HTTP request header field.  `<URGENCY>` must be in range of [0, 7], inclusive.  `<INCREMENTAL>` must be 0 or 1.
 
 # Supported Cipher Suites
 
