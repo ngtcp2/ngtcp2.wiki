@@ -3,6 +3,8 @@
 - https://nghttp2.org:4433 (preferred address :4435)
 - https://nghttp2.org:4434 (forcing Retry)
 
+The all endpoints only speak HTTP/3.
+
 # Special Requests
 
 - `/<N>`: Returns `<N>` bytes of NUL (e.g., `/1000`).
