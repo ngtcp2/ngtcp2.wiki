@@ -6,8 +6,8 @@
 # Special Requests
 
 - `/<N>`: Returns `<N>` bytes of NUL (e.g., /1000).
-- `/<PATH>?push=<PATH_1>&push=<PATH_2>&...&push=<PATH_N>`: Push resources specified by `<PATH_1>`, `<PATH_2>`, ... and `<PATH_N>`, where `<PATH_I>` must start with `/` (e.g., `/?push=/bar`)
-- `/<PATH>?u=<URGENCY>&i=<INCREMENTAL>`: Specify HTTP priority urgency and incremental for server to override priority requested in HTTP request header field.  `<URGENCY>` must be in range of [0, 7], inclusive.  `<INCREMENTAL>` must be 0 or 1 (e.g., `/?u=1&i=1`)
+- `<PATH>?push=<PATH_1>&push=<PATH_2>&...&push=<PATH_N>`: Push resources specified by `<PATH_1>`, `<PATH_2>`, ... and `<PATH_N>`, where `<PATH_I>` must start with `/` (e.g., `/?push=/bar`)
+- `<PATH>?u=<URGENCY>&i=<INCREMENTAL>`: Specify HTTP priority urgency and incremental for server to override priority requested in HTTP request header field.  `<URGENCY>` must be in range of [0, 7], inclusive.  `<INCREMENTAL>` must be 0 or 1 (e.g., `/?u=1&i=1`)
 
 # Supported Cipher Suites
 
