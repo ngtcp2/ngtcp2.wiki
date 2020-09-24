@@ -20,8 +20,8 @@ The all endpoints only speak HTTP/3.
 
 # Supported Groups
 
-- P-256
 - X25519
+- P-256
 - P-384
 - P-521
 
