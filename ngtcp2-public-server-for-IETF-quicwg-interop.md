@@ -1,9 +1,8 @@
 # Endpoints
 
-- https://nghttp2.org:4433 (preferred address :4435)
-- https://nghttp2.org:4434 (forcing Retry)
-
-The all endpoints only speak HTTP/3.
+- https://nghttp2.org:4433 (preferred address :4435, h3 only)
+- https://nghttp2.org:4434 (forcing Retry, h3 only)
+- https://nghttp2.org (powered by [nghttpx](https://nghttp2.org/documentation/nghttpx.1.html), supports h1, h2, and h3, and it does not support the features described below)
 
 # Special Requests
 
