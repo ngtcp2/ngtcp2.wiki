@@ -4,6 +4,11 @@
 - https://nghttp2.org:4434 (forcing Retry, h3 only)
 - https://nghttp2.org (powered by [nghttpx](https://nghttp2.org/documentation/nghttpx.1.html), supports h1, h2, and h3, and it does not support the features described below)
 
+# QUIC versions
+
+https://nghttp2.org:4433 and https://nghttp2.org:4434 support QUIC v2.
+If client initially connects to server with QUIC v1 and QUIC v2 is included in other_versions field of version_information transport parameter, server upgrades connection to QUIC v2.
+
 # Special Requests
 
 - `/<N>`: Returns `<N>` bytes of NUL (e.g., `/1000`).
