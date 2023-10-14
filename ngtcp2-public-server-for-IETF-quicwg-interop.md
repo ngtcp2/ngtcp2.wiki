@@ -27,8 +27,3 @@ If client initially connects to server with QUIC v1 and QUIC v2 is included in o
 - P-256
 - P-384
 - P-521
-
-# Downloading qlog
-
-Server side qlog is available at `https://nghttp2.org/qlog/<SERVER SCID>.sqlog`.
-Please note that they may be deleted at any time without any notice.
