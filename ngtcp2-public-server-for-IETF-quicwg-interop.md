@@ -19,7 +19,6 @@ If client initially connects to server with QUIC v1 and QUIC v2 is included in o
 - TLS_AES_128_GCM_SHA256
 - TLS_AES_256_GCM_SHA384
 - TLS_CHACHA20_POLY1305_SHA256
-- TLS_AES_128_CCM_SHA256
 
 # Supported Groups
 
