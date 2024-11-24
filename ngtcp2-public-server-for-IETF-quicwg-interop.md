@@ -26,3 +26,4 @@ If client initially connects to server with QUIC v1 and QUIC v2 is included in o
 - P-256
 - P-384
 - P-521
+- X25519MLKEM768
